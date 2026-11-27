@@ -1,0 +1,66 @@
+{
+  "example_notice": "ILLUSTRATIVE SYNTHETIC EXAMPLE ONLY — not a formal case, not a benchmark result, not a claim about translation quality.",
+  "case_id": "selftest-001",
+  "status": "success",
+  "status_reason": "all selected synthetic paragraphs translated; no critical mechanical flags",
+  "language": {"source": "en", "target": "zh"},
+  "translation": [
+    {
+      "pid": "S1-b0001",
+      "page": null,
+      "kind": "title",
+      "source": "A Synthetic Study of Attention Gates",
+      "target": "合成注意力门研究",
+      "evidence": {"page": null, "bbox": null, "char_start": 0, "char_end": 36, "quote": "A Synthetic Study of Attention Gates"},
+      "terms": ["注意力门"],
+      "notes": "",
+      "uncertainty": []
+    },
+    {
+      "pid": "S1-b0002",
+      "page": null,
+      "kind": "heading",
+      "source": "Abstract",
+      "target": "摘要",
+      "evidence": {"page": null, "bbox": null, "char_start": 38, "char_end": 46, "quote": "Abstract"},
+      "terms": [],
+      "notes": "",
+      "uncertainty": []
+    },
+    {
+      "pid": "S1-b0003",
+      "page": null,
+      "kind": "body",
+      "source": "We study a synthetic attention gate with 12 units and a threshold of 0.5 (Smith et al., 2020) [3]. The gate does not increase error by more than 2% under the tested conditions.",
+      "target": "我们研究了一个具有 12 个单元、阈值为 0.5 的合成注意力门（Smith et al., 2020）[3]。在测试条件下，该门不会使误差增加超过 2%。",
+      "evidence": {"page": null, "bbox": null, "char_start": 48, "char_end": 219, "quote": "We study a synthetic attention gate with 12 units and a threshold of 0.5 ..."},
+      "terms": ["注意力门", "误差"],
+      "notes": "synthetic deterministic target",
+      "uncertainty": []
+    }
+  ],
+  "glossary": [
+    {"source": "attention gate", "target": "注意力门", "category": "term", "locked": true, "occurrences": 2, "consistency": 1.0},
+    {"source": "error", "target": "误差", "category": "metric", "locked": true, "occurrences": 2, "consistency": 1.0}
+  ],
+  "evidence": [
+    {"pid": "S1-b0003", "page": null, "bbox": null, "quote": "We study a synthetic attention gate ...", "char_start": 48, "char_end": 219}
+  ],
+  "verification": {
+    "status_recommendation": "success",
+    "coverage": 1.0,
+    "flag_summary": {},
+    "critical_count": 0,
+    "manual_review": [],
+    "note": "Illustrative shape only; the real verification report has per-paragraph flags."
+  },
+  "uncertainty": [],
+  "bilingual_markdown": "bilingual.md",
+  "artifacts": [
+    {"path": "bilingual.md", "type": "text/markdown"},
+    {"path": "translation.jsonl", "type": "application/jsonl"},
+    {"path": "glossary.csv", "type": "text/csv"},
+    {"path": "evidence.jsonl", "type": "application/jsonl"},
+    {"path": "verification_report.json", "type": "application/json"}
+  ]
+}

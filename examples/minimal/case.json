@@ -1,0 +1,15 @@
+{
+  "case_id": "selftest-001",
+  "task": "Translate the synthetic paper into Chinese with a locked glossary and page-anchored evidence. This is a synthetic interface test, not a formal case.",
+  "materials": ["source.txt"],
+  "output_contract": {
+    "case_id": "string",
+    "status": "string",
+    "translation": "array",
+    "glossary": "array",
+    "evidence": "array",
+    "uncertainty": "array",
+    "verification": "object",
+    "bilingual_markdown": {"type": "file", "path": "bilingual.md"}
+  }
+}

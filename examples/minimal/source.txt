@@ -1,0 +1,7 @@
+A Synthetic Study of Attention Gates
+
+Abstract
+We study a synthetic attention gate with 12 units and a threshold of 0.5 (Smith et al., 2020) [3]. The gate does not increase error by more than 2% under the tested conditions.
+
+2 Method
+We measured 48 samples at 25 °C using Eq. (1). The result suggests that the gate may reduce error, but this was not tested on clinical data.
