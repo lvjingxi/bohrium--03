@@ -1,0 +1,53 @@
+{
+  "_note": "EXAMPLE ONLY -- illustrative output for the toy case. It is not an official case result and must not be submitted as an answer.",
+  "case_id": "EXAMPLE-minimal-001",
+  "status": "partial",
+  "summary": "Toy manuscript revised and audited; a PDF was not produced because the example environment has no TeX engine.",
+  "revised_tex": "main.tex",
+  "compiled_pdf": null,
+  "change_log": [
+    {
+      "location": "main.tex:Results",
+      "before": "The yield was about 80%.",
+      "after": "The yield of sample A was 82% (Example fact F001).",
+      "reason": "Replace an unsourced approximation with the value in the fact ledger."
+    }
+  ],
+  "citations_used": ["example2020", "example2021"],
+  "deliverables": [
+    {"path": "main.tex", "type": "latex_source", "editable": true,
+     "description": "Example manuscript", "compiled": false}
+  ],
+  "facts": [
+    {"claim": "The yield of sample A is 82%.", "value": "82", "unit": "%",
+     "source": {"file": "input/source.txt", "locator": "p.1", "quote": "82%"},
+     "used_in": "main.tex:Results", "status": "verified"}
+  ],
+  "citations": [
+    {"key": "example2020", "used_in": "main.tex:Results",
+     "source": "refs.bib", "status": "resolved"}
+  ],
+  "changes": [
+    {"file": "main.tex", "locator": "Results, sentence 1",
+     "before": "The yield was about 80%.", "after": "The yield of sample A was 82%.",
+     "reason": "Unsourced approximation replaced by a sourced value.",
+     "source_id": "F001"}
+  ],
+  "uncertainties": [
+    {"item": "No TeX engine in the example environment",
+     "reason": "The example is run without a TeX distribution",
+     "needs_human": false,
+     "impact": "PDF not produced; source and audit are still editable and reviewable"}
+  ],
+  "limitations": [
+    "EXAMPLE ONLY: no real case data, no real PDF, no official score."
+  ],
+  "verification": {
+    "compile": {"status": "no_engine", "engine": null, "passes": 0,
+                "pdf": null, "log": null},
+    "audit": {"errors": 0, "warnings": 1, "report": "evidence/audit.json"},
+    "fact_check": {"unsourced": 0, "report": "evidence/fact_check.json"},
+    "output_contract": {"checked": true, "missing": [],
+                        "fields": ["revised_tex", "compiled_pdf", "change_log", "citations_used"]}
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schema": "latex-compile-benchmark-cases/v1",
+  "note": "Synthetic, self-authored compile-repair cases. They are not official evaluation cases and this benchmark is not an official score.",
+  "cases": [
+    {
+      "id": "01-missing-package",
+      "root": "cases/01-missing-package/main.tex",
+      "stress": "booktabs commands used without the package",
+      "expected_category": "undefined_command",
+      "expected_fix": "add \\usepackage{booktabs}"
+    },
+    {
+      "id": "02-table-columns",
+      "root": "cases/02-table-columns/main.tex",
+      "stress": "row has more cells than the column specification",
+      "expected_category": "table_alignment",
+      "expected_fix": "extend the column specification"
+    },
+    {
+      "id": "03-engine-fontspec",
+      "root": "cases/03-engine-fontspec/main.tex",
+      "stress": "fontspec/Unicode source must be compiled with XeLaTeX",
+      "expected_category": "font_or_encoding",
+      "expected_fix": "switch the engine to XeLaTeX"
+    },
+    {
+      "id": "04-duplicate-xcolor",
+      "root": "cases/04-duplicate-xcolor/main.tex",
+      "stress": "xcolor loaded twice plus booktabs commands without the package",
+      "expected_category": "package_conflict",
+      "expected_fix": "drop the duplicate load, then add the missing package"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "case_id": "EXAMPLE-minimal-001",
+  "note": "EXAMPLE ONLY. Toy facts for the minimal example; not official data.",
+  "terms": [
+    {"source_term": "yield", "target_term": "yield", "source": "examples/minimal/main.tex", "scope": "Results"}
+  ],
+  "facts": [
+    {
+      "id": "F001",
+      "claim": "The yield of sample A is 82%.",
+      "value": "82",
+      "unit": "%",
+      "source": {"file": "examples/minimal/main.tex", "locator": "Section Results, sentence 1", "quote": "The yield of sample A was 82%"},
+      "status": "verified",
+      "used_in": "main.tex:Results"
+    },
+    {
+      "id": "F002",
+      "claim": "The measured offset is 3.2 mm.",
+      "value": "3.2",
+      "unit": "mm",
+      "source": {"file": "examples/minimal/main.tex", "locator": "Section Results, sentence 2", "quote": "The measured offset was 3.2 mm"},
+      "status": "verified",
+      "used_in": "main.tex:Results"
+    },
+    {
+      "id": "F003",
+      "claim": "The toy model coefficient alpha is 0.41.",
+      "value": "0.41",
+      "unit": "",
+      "source": {"file": "examples/minimal/main.tex", "locator": "Equation (1)", "quote": "alpha = 0.41"},
+      "status": "verified",
+      "used_in": "main.tex:Results"
+    },
+    {
+      "id": "F004",
+      "claim": "The yield of sample B is 79%.",
+      "value": "79",
+      "unit": "%",
+      "source": {"file": "examples/minimal/main.tex", "locator": "Table 1, row B", "quote": "B & 79 & 3.0"},
+      "status": "verified",
+      "used_in": "main.tex:Table 1"
+    },
+    {
+      "id": "F005",
+      "claim": "The measured offset of sample B is 3.0 mm.",
+      "value": "3.0",
+      "unit": "mm",
+      "source": {"file": "examples/minimal/main.tex", "locator": "Table 1, row B", "quote": "B & 79 & 3.0"},
+      "status": "verified",
+      "used_in": "main.tex:Table 1"
+    }
+  ],
+  "citations": [
+    {"key": "example2020", "source": "examples/minimal/refs.bib", "locator": "entry example2020", "quote": "A Toy Study of Sample A"},
+    {"key": "example2021", "source": "examples/minimal/refs.bib", "locator": "entry example2021", "quote": "A Toy Follow-up Measurement"}
+  ],
+  "conflicts": [],
+  "gaps": []
+}

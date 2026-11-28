@@ -1,0 +1,54 @@
+% EXAMPLE ONLY -- toy document used to demonstrate the skill.
+% It is not an official case and contains no real scientific result.
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,booktabs,graphicx}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+
+\title{Example: A Minimal Source-Backed Report}
+\author{Example Author}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This example demonstrates a short report whose numbers and citations are
+tracked in a fact ledger. The reported yield is 82\% (Example fact F001) and
+the measured offset is 3.2\,mm (Example fact F002).
+\end{abstract}
+
+\section{Results}
+The yield of sample A was 82\% under the stated conditions
+\citep{example2020}. The measured offset was 3.2\,mm, consistent with the
+earlier report \citep{example2021}.
+
+\begin{equation}
+  y = \alpha x + \beta, \qquad \alpha = 0.41
+  \label{eq:linear}
+\end{equation}
+
+Equation~\eqref{eq:linear} is a toy model; $\alpha$ is taken from the source
+material and is not re-estimated here.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Example measurements (toy data).}
+  \label{tab:measurements}
+  \begin{tabular}{lrr}
+    \toprule
+    Sample & Yield (\%) & Offset (mm) \\
+    \midrule
+    A & 82 & 3.2 \\
+    B & 79 & 3.0 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Table~\ref{tab:measurements} reports the values used in the text.
+
+\bibliographystyle{plainnat}
+\bibliography{refs}
+
+\end{document}

@@ -1,0 +1,13 @@
+{
+  "case_id": "EXAMPLE-minimal-001",
+  "task_type": "revision",
+  "language": "en",
+  "audience": "journal reviewers",
+  "output_contract": {
+    "revised_tex": "path to the revised .tex",
+    "compiled_pdf": "path to the compiled PDF, or null if no engine",
+    "change_log": "list of {location, before, after, reason}",
+    "citations_used": "list of citation keys"
+  },
+  "note": "EXAMPLE ONLY. This toy case is not an official case and its content must not be submitted as an answer."
+}
